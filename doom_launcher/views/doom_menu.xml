@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="action_o2m_doom" model="ir.actions.client">
+        <field name="name">DOOM</field>
+        <field name="tag">o2m_doom_launcher.action</field>
+    </record>
+
+    <menuitem id="menu_o2m_doom_root"
+              name="DOOM"
+              sequence="95"
+              action="action_o2m_doom"/>
+</odoo>
